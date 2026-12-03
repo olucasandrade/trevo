@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     authors: [{ name: 'Trevo Team' }],
     creator: 'Trevo',
     publisher: 'Trevo',
-    metadataBase: new URL('https://app.trevo.rest'),
+    metadataBase: new URL('https://trevo.rest'),
     alternates: {
       canonical: '/',
       languages: {
@@ -66,7 +66,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: 'website',
       locale: locale,
-      url: 'https://app.trevo.rest',
+      url: 'https://trevo.rest',
       title: 'Trevo - CORS Proxy API and API Testing Tool',
       description: 'A modern CORS proxy API and API testing tool to bypass Cross-Origin Resource Sharing restrictions',
       siteName: 'Trevo',
@@ -94,9 +94,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         'max-image-preview': 'large',
         'max-snippet': -1,
       },
-    },
-    verification: {
-      google: 'google-site-verification-code', // Replace with your actual verification code
     },
   };
 }
